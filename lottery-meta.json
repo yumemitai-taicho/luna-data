@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T19:21:46+09:00",
+  "updatedAt": "2026-12-10T19:27:20+09:00",
   "games": {
     "loto7": {
       "enabled": true,
@@ -15,11 +15,11 @@
     "loto6": {
       "enabled": true,
       "displayName": "ロト6",
-      "lastDrawNumber": 2161,
-      "lastDrawDate": "2026-12-07",
-      "recordCount": 2161,
+      "lastDrawNumber": 2162,
+      "lastDrawDate": "2026-12-10",
+      "recordCount": 2162,
       "csvUrl": "https://yumemitai-taicho.github.io/luna-data/loto6-history.csv",
-      "updatedAt": "2026-12-07T19:22:17+09:00",
+      "updatedAt": "2026-12-10T19:27:20+09:00",
       "source": "TS4"
     },
     "miniloto": {
