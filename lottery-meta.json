@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T20:18:53+09:00",
+  "updatedAt": "2026-12-22T19:21:44+09:00",
   "games": {
     "loto7": {
       "enabled": true,
@@ -25,11 +25,11 @@
     "miniloto": {
       "enabled": true,
       "displayName": "ミニロト",
-      "lastDrawNumber": 1417,
-      "lastDrawDate": "2026-12-15",
-      "recordCount": 1417,
+      "lastDrawNumber": 1418,
+      "lastDrawDate": "2026-12-22",
+      "recordCount": 1418,
       "csvUrl": "https://yumemitai-taicho.github.io/luna-data/miniloto-history.csv",
-      "updatedAt": "2026-12-15T19:21:54+09:00",
+      "updatedAt": "2026-12-22T19:21:44+09:00",
       "source": "TS4"
     },
     "numbers3": {
